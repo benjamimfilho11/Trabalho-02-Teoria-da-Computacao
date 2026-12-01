@@ -1,0 +1,58 @@
+
+{
+    "estados": [
+        "q0", "qA", "qB", "qA2", "qB2", "qVolta", "qf"
+    ],
+    "alfabeto_entrada": ["a", "b"],
+    "alfabeto_fita": ["a", "b", "X", "Y", "_"],
+    "estado_inicial": "q0",
+    "estados_finais": ["qf"],
+    "transicoes": [
+        ["q0", "X", "q0", "X", "D"],
+        ["q0", "Y", "q0", "Y", "D"],
+        ["q0", "a", "qA", "X", "D"],
+        ["q0", "b", "qB", "Y", "D"],
+        ["q0", "_", "qf", "_", "D"],
+
+        ["qA", "a", "qA", "a", "D"],
+        ["qA", "b", "qA", "b", "D"],
+        ["qA", "X", "qA", "X", "D"],
+        ["qA", "Y", "qA", "Y", "D"],
+        ["qA", "_", "qA2", "_", "E"],
+
+        ["qA2", "X", "qA2", "X", "E"],
+        ["qA2", "Y", "qA2", "Y", "E"],
+        ["qA2", "a", "qVolta", "X", "E"],
+        ["qA2", "_", "qf", "_", "D"],
+
+        ["qB", "a", "qB", "a", "D"],
+        ["qB", "b", "qB", "b", "D"],
+        ["qB", "X", "qB", "X", "D"],
+        ["qB", "Y", "qB", "Y", "D"],
+        ["qB", "_", "qB2", "_", "E"],
+
+        ["qB2", "X", "qB2", "X", "E"],
+        ["qB2", "Y", "qB2", "Y", "E"],
+        ["qB2", "b", "qVolta", "Y", "E"],
+        ["qB2", "_", "qf", "_", "D"],
+
+        ["qVolta", "a", "qVolta", "a", "E"],
+        ["qVolta", "b", "qVolta", "b", "E"],
+        ["qVolta", "X", "qVolta", "X", "E"],
+        ["qVolta", "Y", "qVolta", "Y", "E"],
+        ["qVolta", "_", "q0", "_", "D"]
+    ],
+    "cadeias_teste": [
+        "",
+        "a",
+        "b",
+        "aa",
+        "bb",
+        "aba",
+        "abba",
+        "baab",
+        "ab",
+        "aab",
+        "abb"
+    ]
+}
