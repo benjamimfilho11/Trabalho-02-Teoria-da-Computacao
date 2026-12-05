@@ -22,7 +22,7 @@ def exibir_configuracao(configuracao, passo):
     print(f"\nPasso {passo}")
     print(f"Estado: {estado}")
     print("Fita:   " + "  ".join(simbolos))
-    print("Cabeça: " + "  ".join(posicoes))
+    print("Cabeça:  " + "  ".join(posicoes))
 
 
 def exibir_resultado(entrada, resultado, rastreio=False):
