@@ -17,7 +17,7 @@ def exibir_configuracao(configuracao, passo):
 
     for posicao in range(inicio, fim + 1):
         simbolos.append(fita.get(posicao, "_"))
-        posicoes.append(" ^ " if posicao == cabeca else "   ")
+        posicoes.append("^" if posicao == cabeca else " ")
 
     print(f"\nPasso {passo}")
     print(f"Estado: {estado}")
